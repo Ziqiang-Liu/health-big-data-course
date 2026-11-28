@@ -16,7 +16,8 @@
 ├── session6-机器学习/
 ├── session7-线性模型/
 ├── session8-svm/
-└── session9-集成学习/
+├── session9-集成学习/
+└── session10-过拟合/
 ```
 
 各讲按需在 `课件/` 下设置 `data/`（实验数据）、`notebook/` 或 `notebooks/`（Jupyter 笔记本）、`slides/`（幻灯片）、`scripts/`（实验脚本）和 `assets/`（图表与配套数据）。
@@ -32,5 +33,8 @@
 | [第 7 讲](./session7-线性模型/) | 逻辑回归与线性判别分析（LDA） | [线性模型实验笔记本](./session7-线性模型/课件/notebooks/linear-models-lab.ipynb) | [线性模型工作单](./session7-线性模型/作业/worksheet_刘子强.docx) |
 | [第 8 讲](./session8-svm/) | 支持向量机（SVM）的分类边界、间隔与核函数 | [SVM 实验笔记本](./session8-svm/课件/svm-lab.ipynb) | [SVM 工作单](./session8-svm/作业/worksheet.docx) |
 | [第 9 讲](./session9-集成学习/) | 自助抽样、随机森林与提升法 | [数据与实验说明](./session9-集成学习/课件/README.md) | [集成学习与 Bootstrapping 作业](./session9-集成学习/作业/作业_集成学习与Bootstrapping.docx) |
+| [第 10 讲](./session10-过拟合/) | 欠拟合与过拟合的识别、数据泄露与模型验证 | [课件说明](./session10-过拟合/课件/README.md) · [已完成的工作单](./session10-过拟合/课件/student-worksheet.md) | [欠拟合与过拟合实验报告](./session10-过拟合/作业/作业_欠拟合与过拟合的识别.docx) |
 
-索引采用项目目录的讲次。`session4-统计检验/` 中的课件题为《第四课 高维数据与降维》。第 5 至第 9 讲的课件说明沿用原编号，依次标为第 6 至第 10 讲。
+索引采用项目目录的讲次。`session4-统计检验/` 中的课件题为《第四课 高维数据与降维》。第 5 至第 10 讲的课件说明沿用原编号，依次标为第 6 至第 11 讲。
+
+第 10 讲报告用到的[代码](./session10-过拟合/作业/代码/)、[实验结果 CSV](./session10-过拟合/作业/实验结果/)和[图表原图](./session10-过拟合/作业/图表/)均保存在本讲的作业目录。
