@@ -1,0 +1,46 @@
+{
+  "data": "session10-过拟合/课件/data/wdbc.csv",
+  "positive_class": "malignant=1",
+  "seed": 42,
+  "classification_threshold": 0.5,
+  "development_test_split": [
+    455,
+    114
+  ],
+  "training_validation_split": [
+    341,
+    114
+  ],
+  "penalty_l1_ratios": {
+    "L1": 1.0,
+    "L2": 0.0,
+    "Elastic Net": 0.5
+  },
+  "E1_path_C": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    100.0
+  ],
+  "E2_grid_C": [
+    1.0
+  ],
+  "E2_outer_folds": 5,
+  "E2_inner_folds": 4,
+  "E3_calibration_C": {
+    "Nearly unregularized": 1000000.0,
+    "L2 C=1": 1.0,
+    "L2 C=0.01": 0.01
+  },
+  "E3_calibration_folds": 5,
+  "E3_bootstrap_repetitions": 2000,
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "scikit-learn": "1.8.0"
+}
