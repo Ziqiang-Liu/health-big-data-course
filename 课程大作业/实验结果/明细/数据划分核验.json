@@ -1,0 +1,13 @@
+{
+  "records": 210281,
+  "unique_ids": 210281,
+  "unique_sequences": 210281,
+  "train_only_vocabulary": true,
+  "vocab_sha256": "09795d59de9be06e577078b810fa8af0b0348f9ce523c47d279d47494f0d93ba",
+  "input_digests": {
+    "train": "6667c7c27f5c53def07723e70747f8d663f59d12b055f421c6e1570296358be4",
+    "val": "1f3186db714d5b6f2bc947286c14bda07b1b7708db28e37ba7a5d87c54f67997",
+    "internal": "8a5c77675a56ecc8f89d683685c3e1bebefa245bd26010f9c46f202edceab911",
+    "external": "b91dbd80012a7ceaeeb54a3b7bc80640cb3c8a8bc369dd4f5ee327ce78c6db83"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seed": 20261212,
+  "features": {
+    "AAC": 20,
+    "PseAAC": 50,
+    "CTD": 273,
+    "Moran": 240,
+    "DPC": 400,
+    "6-mer": 500
+  },
+  "methods": [
+    "LR",
+    "SVM",
+    "NB",
+    "DT",
+    "RF",
+    "ET",
+    "Ada",
+    "XGB"
+  ],
+  "configs_each": 24,
+  "combinations": 48,
+  "parameter_sets": 1152,
+  "fit": "train",
+  "selection": "val",
+  "test": [
+    "internal",
+    "external"
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.7.2",
+  "scipy": "1.16.3",
+  "xgboost": "3.1.3",
+  "xgb_device": "cpu"
+}

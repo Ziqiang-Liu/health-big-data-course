@@ -1,0 +1,46 @@
+{
+  "windows": 67325085,
+  "distinct": 19586117,
+  "sequences": 167858,
+  "fit_partition": "train",
+  "train_hash": "1538110855e771b3801bc270c7a2627d7463eb12844db2c612022c6fa1f600bd",
+  "vocabulary_sha256": "09795d59de9be06e577078b810fa8af0b0348f9ce523c47d279d47494f0d93ba",
+  "width": 500,
+  "transform_only": [
+    "val",
+    "internal",
+    "external"
+  ],
+  "train": {
+    "n": 167858,
+    "windows": 67325085,
+    "unknown": 0,
+    "empty": 0,
+    "truncated": 35590,
+    "padded": 131997
+  },
+  "val": {
+    "n": 20982,
+    "windows": 8433872,
+    "unknown": 1103276,
+    "empty": 0,
+    "truncated": 3176,
+    "padded": 17786
+  },
+  "internal": {
+    "n": 20983,
+    "windows": 8444835,
+    "unknown": 1119836,
+    "empty": 0,
+    "truncated": 3109,
+    "padded": 17854
+  },
+  "external": {
+    "n": 458,
+    "windows": 243567,
+    "unknown": 82922,
+    "empty": 0,
+    "truncated": 57,
+    "padded": 400
+  }
+}
